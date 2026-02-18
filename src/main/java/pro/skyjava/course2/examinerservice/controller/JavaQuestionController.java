@@ -3,7 +3,7 @@ import org.springframework.web.bind.annotation.*;
 import pro.skyjava.course2.examinerservice.domain.Question;
 import pro.skyjava.course2.examinerservice.service.JavaQuestionService;
 
-import java.util.Collection;
+import java .util.Collection;
 
 @RestController
 @RequestMapping("/exam/java")
